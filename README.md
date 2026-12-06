@@ -50,8 +50,9 @@
 ## 📊 Statistiques GitHub
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=darkkyokusanagi&show_icons=true&theme=tokyonight&locale=fr&hide_border=true" alt="Statistiques GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=darkkyokusanagi&layout=compact&theme=tokyonight&locale=fr&hide_border=true" alt="Langages les plus utilisés" />
+  <img src="https://img.shields.io/github/followers/darkkyokusanagi?label=Abonn%C3%A9s&style=for-the-badge&logo=github&color=1a1b27" alt="Abonnés" />
+  <img src="https://img.shields.io/github/stars/darkkyokusanagi?label=%C3%89toiles&style=for-the-badge&logo=github&color=1a1b27" alt="Étoiles" />
+  <img src="https://komarev.com/ghpvc/?username=darkkyokusanagi&label=Visites%20du%20profil&style=for-the-badge&color=1a1b27" alt="Visites du profil" />
 </p>
 
 ---
